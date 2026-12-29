@@ -1,0 +1,6 @@
+{
+  "name": "Personal Finance Tracker — Global Error Handlers",
+  "description": "Production-ready Java 21 & Spring Boot 3.4.x Level 27 Global Error Handlers project with interactive ledger workbench, error path simulator, structured MDC log viewer, and source explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
